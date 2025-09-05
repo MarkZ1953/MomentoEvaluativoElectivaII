@@ -1,0 +1,261 @@
+ /* Estilos generales */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ body {
+     background-color: #f5f7fa;
+     color: #333;
+     line-height: 1.6;
+ }
+
+ .container {
+     width: 90%;
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 20px;
+ }
+
+ /* Encabezado */
+ header {
+     background: linear-gradient(135deg, #1a73e8 0%, #6c5ce7 100%);
+     color: white;
+     padding: 40px 0;
+     text-align: center;
+     border-radius: 0 0 20px 20px;
+     margin-bottom: 30px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+ }
+
+ header h1 {
+     font-size: 2.5rem;
+     margin-bottom: 15px;
+ }
+
+ header p {
+     font-size: 1.2rem;
+     max-width: 800px;
+     margin: 0 auto;
+ }
+
+ /* Introducción */
+ .intro {
+     background-color: white;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+     margin-bottom: 30px;
+ }
+
+ .intro h2 {
+     color: #1a73e8;
+     margin-bottom: 15px;
+ }
+
+ /* Tarjetas de modelos de servicio */
+ .modelos {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+     gap: 25px;
+     margin-bottom: 40px;
+ }
+
+ .modelo-card {
+     background: white;
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .modelo-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+ }
+
+ .card-header {
+     color: white;
+     padding: 20px;
+     text-align: center;
+ }
+
+ .iaas .card-header {
+     background: linear-gradient(135deg, #FF4E50 0%, #F9D423 100%);
+ }
+
+ .paas .card-header {
+     background: linear-gradient(135deg, #3A7BD5 0%, #00D2FF 100%);
+ }
+
+ .saas .card-header {
+     background: linear-gradient(135deg, #56AB2F 0%, #A8E063 100%);
+ }
+
+ .card-body {
+     padding: 25px;
+ }
+
+ .card-body h3 {
+     margin-bottom: 15px;
+     color: #2d3436;
+ }
+
+ .ejemplos {
+     margin-top: 20px;
+     background-color: #f8f9fa;
+     padding: 15px;
+     border-radius: 8px;
+ }
+
+ .ejemplos h4 {
+     margin-bottom: 10px;
+     color: #636e72;
+ }
+
+ .ejemplos ul {
+     list-style-type: none;
+ }
+
+ .ejemplos li {
+     padding: 5px 0;
+     border-bottom: 1px dashed #ddd;
+ }
+
+ .ejemplos li:last-child {
+     border-bottom: none;
+ }
+
+ /* Sección de modelos de despliegue */
+ .despliegue {
+     background-color: white;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+     margin-bottom: 30px;
+ }
+
+ .despliegue h2 {
+     text-align: center;
+     color: #1a73e8;
+     margin-bottom: 20px;
+ }
+
+ .modelo-despliegue {
+     margin-bottom: 25px;
+     padding-bottom: 25px;
+     border-bottom: 1px solid #eee;
+ }
+
+ .modelo-despliegue:last-child {
+     border-bottom: none;
+     margin-bottom: 0;
+     padding-bottom: 0;
+ }
+
+ .modelo-despliegue h3 {
+     color: #1a73e8;
+     margin-bottom: 10px;
+ }
+
+ /* Sección de proveedores */
+ .proveedores {
+     background-color: white;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+     margin-bottom: 30px;
+ }
+
+ .proveedores h2 {
+     text-align: center;
+     color: #1a73e8;
+     margin-bottom: 20px;
+ }
+
+ .proveedores-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+     gap: 20px;
+     text-align: center;
+ }
+
+ .proveedor {
+     padding: 20px;
+     background-color: #f8f9fa;
+     border-radius: 8px;
+     transition: transform 0.3s ease;
+ }
+
+ .proveedor:hover {
+     transform: translateY(-5px);
+     background-color: #e3f2fd;
+ }
+
+ .proveedor h3 {
+     margin-bottom: 10px;
+     color: #2d3436;
+ }
+
+ /* Tabla comparativa */
+ .comparativa {
+     background-color: white;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+     margin-bottom: 30px;
+     overflow-x: auto;
+ }
+
+ .comparativa h2 {
+     text-align: center;
+     color: #1a73e8;
+     margin-bottom: 20px;
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     margin: 20px 0;
+ }
+
+ th,
+ td {
+     padding: 15px;
+     text-align: left;
+     border: 1px solid #ddd;
+ }
+
+ th {
+     background-color: #1a73e8;
+     color: white;
+ }
+
+ tr:nth-child(even) {
+     background-color: #f8f9fa;
+ }
+
+ /* Pie de página */
+ footer {
+     text-align: center;
+     padding: 20px;
+     color: #636e72;
+     font-size: 0.9rem;
+ }
+
+ /* Responsive */
+ @media (max-width: 768px) {
+     header h1 {
+         font-size: 2rem;
+     }
+
+     .modelos {
+         grid-template-columns: 1fr;
+     }
+
+     .proveedores-grid {
+         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+     }
+ }

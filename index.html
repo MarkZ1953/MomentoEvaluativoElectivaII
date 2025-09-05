@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos de Cloud Computing</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Modelos de Cloud Computing</h1>
+            <p>Descubre los diferentes modelos de servicios y despliegue en la nube, y los principales proveedores</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>¿Qué es Cloud Computing?</h2>
+            <p>Cloud Computing es una tecnología que permite acceder a recursos informáticos (como servidores,
+                almacenamiento, bases de datos, redes, software) a través de Internet, sin necesidad de contar con
+                infraestructura física local. Los proveedores de nube ofrecen estos servicios bajo demanda, típicamente
+                con un modelo de pago por uso.</p>
+            <p>Existen diferentes modelos de servicio (IaaS, PaaS, SaaS) y modelos de despliegue (pública, privada,
+                híbrida, multicloud) que ofrecen distintos niveles de control, flexibilidad y gestión para satisfacer
+                diversas necesidades empresariales.</p>
+        </section>
+
+        <section>
+            <h2>Modelos de Servicio en la Nube</h2>
+            <div class="modelos">
+                <div class="modelo-card iaas">
+                    <div class="card-header">
+                        <h2>IaaS</h2>
+                        <p>Infrastructure as a Service</p>
+                    </div>
+                    <div class="card-body">
+                        <h3>Infraestructura como Servicio</h3>
+                        <p>IaaS proporciona los componentes fundamentales para la TI en la nube, como recursos de
+                            computación, almacenamiento y redes. Con IaaS, las empresas pueden implementar y ejecutar
+                            software arbitrario, incluyendo sistemas operativos y aplicaciones.
+                        </p>
+                        <p>Los usuarios no gestionan la infraestructura cloud subyacente, pero tienen control sobre los
+                            sistemas operativos, almacenamiento y aplicaciones desplegadas.</p>
+
+                        <div class="ejemplos">
+                            <h4>Ejemplos de IaaS:</h4>
+                            <ul>
+                                <li>Amazon Web Services (AWS)</li>
+                                <li>Microsoft Azure</li>
+                                <li>Google Cloud Platform</li>
+                                <li>DigitalOcean</li>
+                                <li>IBM Cloud</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modelo-card paas">
+                    <div class="card-header">
+                        <h2>PaaS</h2>
+                        <p>Platform as a Service</p>
+                    </div>
+                    <div class="card-body">
+                        <h3>Plataforma como Servicio</h3>
+                        <p>PaaS proporciona un entorno listo para usar donde los desarrolladores pueden crear, probar y
+                            desplegar aplicaciones sin preocuparse por la infraestructura subyacente. El proveedor
+                            gestiona el hardware, sistemas operativos y herramientas de desarrollo.</p>
+                        <p>Este modelo permite a los desarrolladores centrarse únicamente en la escritura del código y
+                            la lógica de la aplicación, mejorando la productividad y reduciendo el tiempo de desarrollo.
+                        </p>
+
+                        <div class="ejemplos">
+                            <h4>Ejemplos de PaaS:</h4>
+                            <ul>
+                                <li>Heroku</li>
+                                <li>Google App Engine</li>
+                                <li>OpenShift</li>
+                                <li>AWS Elastic Beanstalk</li>
+                                <li>Microsoft Azure App Service</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modelo-card saas">
+                    <div class="card-header">
+                        <h2>SaaS</h2>
+                        <p>Software as a Service</p>
+                    </div>
+                    <div class="card-body">
+                        <h3>Software como Servicio</h3>
+                        <p>SaaS ofrece aplicaciones completas alojadas en la nube a las que los usuarios acceden
+                            principalmente a través de un navegador web. El proveedor se encarga de todo el
+                            mantenimiento, actualizaciones y gestión de la infraestructura.</p>
+                        <p>Los usuarios no necesitan instalar ni mantener software, simplemente utilizan la aplicación a
+                            través de Internet, típicamente mediante una suscripción.</p>
+
+                        <div class="ejemplos">
+                            <h4>Ejemplos de SaaS:</h4>
+                            <ul>
+                                <li>Google Workspace (Gmail, Drive)</li>
+                                <li>Microsoft Office 365</li>
+                                <li>Salesforce</li>
+                                <li>Dropbox</li>
+                                <li>Slack</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="despliegue">
+            <h2>Modelos de Despliegue en la Nube</h2>
+
+            <div class="modelo-despliegue">
+                <h3>Nube Pública</h3>
+                <p>Las nubes públicas proporcionan recursos a través de Internet, como recursos de computación,
+                    almacenamiento, red, entornos de desarrollo y despliegue y aplicaciones. Estos servicios pertenecen
+                    y los ejecutan proveedores externos de servicios en la nube, como Google Cloud, AWS o Azure.</p>
+                <p><strong>Ventajas:</strong> Rentabilidad, escalabilidad prácticamente ilimitada y accesibilidad desde
+                    cualquier lugar con conexión a Internet.</p>
+                <p><strong>Desafíos:</strong> Problemas de seguridad por infraestructura compartida, control limitado
+                    sobre la infraestructura y dependencia de la conexión a Internet.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Nube Privada</h3>
+                <p>Las nubes privadas las crea, ejecuta y utiliza una sola organización, normalmente on-premise. Ofrecen
+                    un mayor control, personalización y seguridad de los datos, pero conllevan costes y limitaciones de
+                    recursos similares a los de los entornos de TI tradicionales.</p>
+                <p><strong>Ventajas:</strong> Mayor control sobre la personalización y seguridad, mejor cumplimiento
+                    normativo y mejor rendimiento para aplicaciones críticas.</p>
+                <p><strong>Desafíos:</strong> Mayores costes iniciales y de mantenimiento, escalabilidad limitada que
+                    requiere inversiones adicionales.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Nube Híbrida</h3>
+                <p>Los entornos que combinan al menos un entorno de computación privado (infraestructura de TI
+                    tradicional o nube privada) con una o varias nubes públicas se denominan nubes híbridas. Gracias a
+                    ellas, puedes aprovechar los recursos y servicios de diferentes entornos de computación y elegir el
+                    que mejor se adapte a las cargas de trabajo.</p>
+                <p>Estos entornos están interconectados mediante tecnologías de red, como redes privadas virtuales (VPN)
+                    o conexiones dedicadas, que permiten una comunicación y un intercambio de datos seguros entre los
+                    recursos de las nubes públicas y privadas.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Multicloud</h3>
+                <p>Un enfoque multicloud utiliza varios proveedores de servicios de nube pública para satisfacer
+                    diferentes necesidades empresariales o para evitar la dependencia de un proveedor. En una
+                    arquitectura multicloud, las organizaciones distribuyen sus cargas de trabajo entre diferentes CSP
+                    como AWS, Azure y Google Cloud para aprovechar las fortalezas y capacidades relativas de cada
+                    proveedor.</p>
+                <p><strong>Ventajas:</strong> Flexibilidad, redundancia e independencia del proveedor, lo que permite
+                    mitigar riesgos y evitar la dependencia de un único proveedor.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Nube Comunitaria</h3>
+                <p>En un modelo de despliegue de nube comunitaria, la infraestructura de la nube se comparte entre
+                    varias organizaciones con preocupaciones comunes como el cumplimiento de la normativa, requisitos
+                    específicos del sector o misiones compartidas. Las nubes comunitarias permiten colaborar y compartir
+                    recursos al tiempo que atienden necesidades específicas de una comunidad o industria concreta.</p>
+            </div>
+        </section>
+
+        <section class="proveedores">
+            <h2>Principales Proveedores de Cloud Computing</h2>
+            <div class="proveedores-grid">
+                <div class="proveedor">
+                    <h3>Amazon Web Services (AWS)</h3>
+                    <p>Líder del mercado con amplia gama de servicios y presencia global.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>Microsoft Azure</h3>
+                    <p>Excelente integración con productos Microsoft, fuerte en entornos híbridos.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>Google Cloud Platform (GCP)</h3>
+                    <p>Fortaleza en análisis de datos, IA/ML y Kubernetes.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>IBM Cloud</h3>
+                    <p>Enfoque en soluciones empresariales y multicloud.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>Alibaba Cloud</h3>
+                    <p>Líder en el mercado asiático, con creciente presencia global.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>DigitalOcean</h3>
+                    <p>Enfocado en PYMEs y desarrolladores, con precios simples.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>Oracle Cloud</h3>
+                    <p>Fortaleza en bases de datos y aplicaciones empresariales.</p>
+                </div>
+
+                <div class="proveedor">
+                    <h3>Salesforce</h3>
+                    <p>Especializado en SaaS, especialmente CRM.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="comparativa">
+            <h2>Comparativa entre Modelos de Cloud Computing</h2>
+            <table>
+                <tr>
+                    <th>Aspecto</th>
+                    <th>IaaS</th>
+                    <th>PaaS</th>
+                    <th>SaaS</th>
+                </tr>
+                <tr>
+                    <td>Nivel de control</td>
+                    <td>Alto control sobre sistemas operativos, almacenamiento y aplicaciones</td>
+                    <td>Control sobre aplicaciones y configuraciones específicas del entorno</td>
+                    <td>Mínimo control, solo uso de la aplicación</td>
+                </tr>
+                <tr>
+                    <td>Gestión</td>
+                    <td>Usuario gestiona aplicaciones, datos, runtime, middleware y SO</td>
+                    <td>Proveedor gestiona runtime, middleware y SO; usuario gestiona aplicaciones</td>
+                    <td>Proveedor gestiona toda la infraestructura y aplicación</td>
+                </tr>
+                <tr>
+                    <td>Complexidad técnica</td>
+                    <td>Alta (requiere conocimientos técnicos avanzados)</td>
+                    <td>Media (orientado a desarrolladores)</td>
+                    <td>Baja (accesible para usuarios finales)</td>
+                </tr>
+                <tr>
+                    <td>Personalización</td>
+                    <td>Alto grado de personalización</td>
+                    <td>Personalización dentro del entorno proporcionado</td>
+                    <td>Personalización limitada a configuraciones de usuario</td>
+                </tr>
+                <tr>
+                    <td>Ejemplos</td>
+                    <td>AWS EC2, Google Compute Engine, Azure Virtual Machines</td>
+                    <td>Heroku, Google App Engine, OpenShift</td>
+                    <td>Gmail, Office 365, Salesforce</td>
+                </tr>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Información basada en los resulta
