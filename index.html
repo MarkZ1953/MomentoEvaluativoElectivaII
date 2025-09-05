@@ -214,49 +214,45 @@
             </div>
         </section>
 
-        <section class="comparativa">
-            <h2>Comparativa entre Modelos de Cloud Computing</h2>
-            <table>
-                <tr>
-                    <th>Aspecto</th>
-                    <th>IaaS</th>
-                    <th>PaaS</th>
-                    <th>SaaS</th>
-                </tr>
-                <tr>
-                    <td>Nivel de control</td>
-                    <td>Alto control sobre sistemas operativos, almacenamiento y aplicaciones</td>
-                    <td>Control sobre aplicaciones y configuraciones específicas del entorno</td>
-                    <td>Mínimo control, solo uso de la aplicación</td>
-                </tr>
-                <tr>
-                    <td>Gestión</td>
-                    <td>Usuario gestiona aplicaciones, datos, runtime, middleware y SO</td>
-                    <td>Proveedor gestiona runtime, middleware y SO; usuario gestiona aplicaciones</td>
-                    <td>Proveedor gestiona toda la infraestructura y aplicación</td>
-                </tr>
-                <tr>
-                    <td>Complexidad técnica</td>
-                    <td>Alta (requiere conocimientos técnicos avanzados)</td>
-                    <td>Media (orientado a desarrolladores)</td>
-                    <td>Baja (accesible para usuarios finales)</td>
-                </tr>
-                <tr>
-                    <td>Personalización</td>
-                    <td>Alto grado de personalización</td>
-                    <td>Personalización dentro del entorno proporcionado</td>
-                    <td>Personalización limitada a configuraciones de usuario</td>
-                </tr>
-                <tr>
-                    <td>Ejemplos</td>
-                    <td>AWS EC2, Google Compute Engine, Azure Virtual Machines</td>
-                    <td>Heroku, Google App Engine, OpenShift</td>
-                    <td>Gmail, Office 365, Salesforce</td>
-                </tr>
-            </table>
+        <section class="despliegue">
+            <h2>Explicacion Comandos de Git Utilizados</h2>
+
+            <div class="modelo-despliegue">
+                <h3>Crear Repositorio</h3>
+                <p><code>git init</code>: Inicializa un nuevo repositorio Git en el directorio actual.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Crear Rama</h3>
+                <p><code>git branch main</code>: Crea una nueva rama llamada "main".</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Cambiar de Rama</h3>
+                <p><code>git checkout main</code>: Cambia a la rama "main".</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Agregar Archivos</h3>
+                <p><code>git add .</code>: Agrega todos los archivos en el directorio actual al área de preparación.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Confirmar Cambios</h3>
+                <p><code>git commit -m "Mensaje de confirmación"</code>: Confirma los cambios en el área de preparación
+                    con un mensaje descriptivo.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Ver Estado</h3>
+                <p><code>git status</code>: Muestra el estado actual del repositorio, incluyendo archivos modificados y
+                    no rastreados.</p>
+            </div>
+
+            <div class="modelo-despliegue">
+                <h3>Ver Historial</h3>
+                <p><code>git log</code>: Muestra el historial de confirmaciones del repositorio.</p>
+            </div>
+
         </section>
     </div>
-
-    <footer>
-        <div class="container">
-            <p>Información basada en los resulta
